@@ -1,0 +1,22 @@
+# databases and large data (not published)
+*.db
+!data/ml_gold.db
+*.db-shm
+*.db-wal
+*.zip
+*.rar
+*.gz
+*.xlsx
+*.pptx
+
+# local files
+ACCESS.txt
+query_log.db
+review/
+
+# Python / Jupyter
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+.env
+.venv/
